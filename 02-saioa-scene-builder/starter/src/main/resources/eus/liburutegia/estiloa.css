@@ -1,0 +1,30 @@
+
+.root {
+    -fx-background-color: #eaf2f8;
+}
+
+.label {
+    -fx-font-size: 14px;
+}
+
+#lblIzenburua {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a5276;
+}
+
+#lblMezua {
+    -fx-text-fill: #2874a6;
+    -fx-font-weight: bold;
+}
+
+.botoi-nagusia {
+    -fx-background-color: #2874a6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+}
+
+.botoi-nagusia:hover {
+    -fx-background-color: #154360;
+}
