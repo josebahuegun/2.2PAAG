@@ -8,6 +8,9 @@ import javafx.scene.control.RadioButton;
 import javafx.scene.control.Slider;
 import javafx.scene.control.TextField;
 import javafx.scene.control.ToggleGroup;
+import java.io.IOException;
+import eus.liburutegia.SceneManager;
+import eus.liburutegia.Pantaila;
 
 public class BilaketaController {
 
@@ -31,6 +34,11 @@ public class BilaketaController {
         urteaLabel.setText(String.valueOf((int) urteaSlider.getValue()));
         urteaSlider.valueProperty().addListener((obs, zaharra, berria) ->
                 urteaLabel.setText(String.valueOf(berria.intValue())));
+    }
+
+    @FXML
+    private void liburuBerria() throws IOException {
+        SceneManager.aldatu(Pantaila.LIBURU_FORM);
     }
 
     /** "Bilatu" botoia eta testu-eremuan Enter sakatzea. */
