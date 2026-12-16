@@ -4,6 +4,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 
 import java.io.IOException;
+import java.io.UncheckedIOException;
 
 public class SceneManager {
 
@@ -13,11 +14,18 @@ public class SceneManager {
         scene = eszena;
     }
 
-    public static void aldatu(Pantaila pantaila) throws IOException {
-        FXMLLoader loader = new FXMLLoader(
-                SceneManager.class.getResource(pantaila.getFxml())
-        );
+    public static <T> T aldatu(Pantaila pantaila) {
+        try {
+            FXMLLoader loader = new FXMLLoader(
+                    SceneManager.class.getResource(pantaila.getFxml())
+            );
 
-        scene.setRoot(loader.load());
+            scene.setRoot(loader.load());
+
+            return loader.getController();
+
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
     }
 }

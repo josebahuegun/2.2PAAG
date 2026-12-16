@@ -6,6 +6,9 @@ import javafx.scene.control.TextField;
 import java.io.IOException;
 import eus.liburutegia.SceneManager;
 import eus.liburutegia.Pantaila;
+import eus.liburutegia.controller.BilaketaController;
+
+
 
 public class LiburuFormController {
 
@@ -31,6 +34,10 @@ public class LiburuFormController {
         }
         mezuaLabel.setText("Gordeta: " + izenburuaField.getText()
                 + " (" + egileaField.getText() + ", " + urtea + ")");
+        BilaketaController kontrolatzailea =
+                SceneManager.aldatu(Pantaila.BILAKETA);
+
+        kontrolatzailea.erakutsiGordeta(izenburuaField.getText());
     }
     @FXML
     private void atzera() throws IOException {

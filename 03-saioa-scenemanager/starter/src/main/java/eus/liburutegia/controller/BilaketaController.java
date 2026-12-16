@@ -54,6 +54,9 @@ public class BilaketaController {
         mezuaLabel.setText(mezua);
     }
 
+    public void erakutsiGordeta(String izenburua) {
+        mezuaLabel.setText("Gordeta: " + izenburua);
+    }
     /** "Garbitu" botoia: hasierako egoerara itzuli. */
     @FXML
     private void garbitu() {
