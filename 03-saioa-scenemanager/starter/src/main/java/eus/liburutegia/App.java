@@ -6,19 +6,17 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import java.io.IOException;
+import javafx.scene.layout.Pane;
 
 public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
 
-        Parent root = FXMLLoader.load(
-                getClass().getResource(Pantaila.BILAKETA.getFxml())
-        );
-
-        Scene scene = new Scene(root);
+        Scene scene = new Scene(new Pane(), 520, 420);
 
         SceneManager.init(scene);
+        SceneManager.aldatu(Pantaila.BILAKETA);
 
         stage.setTitle("Liburutegia");
         stage.setScene(scene);
