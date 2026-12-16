@@ -12,11 +12,11 @@ public class App extends Application {
     @Override
     public void start(Stage stage) throws IOException {
 
-        FXMLLoader loader = new FXMLLoader(
+        Parent root = FXMLLoader.load(
                 getClass().getResource(Pantaila.BILAKETA.getFxml())
         );
 
-        Scene scene = new Scene(loader.load());
+        Scene scene = new Scene(root);
 
         SceneManager.init(scene);
 

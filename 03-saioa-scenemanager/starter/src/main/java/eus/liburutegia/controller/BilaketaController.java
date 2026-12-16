@@ -41,7 +41,7 @@ public class BilaketaController {
         SceneManager.aldatu(Pantaila.LIBURU_FORM);
     }
 
-    /** "Bilatu" botoia kaka eta testu-eremuan Enter sakatzea. */
+    /** "Bilatu" botoia eta testu-eremuan Enter sakatzea. */
     @FXML
     private void bilatu() {
         RadioButton formatua = (RadioButton) formatuaGroup.getSelectedToggle();
